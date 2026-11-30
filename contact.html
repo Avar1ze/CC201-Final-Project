@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LAGAW</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">LAGAW</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-title">
+      <h1>Contact</h1>
+      <p>Have a place to suggest or a question? Get in touch.</p>
+    </section>
+
+    <section class="contact-layout">
+
+      <!-- Contact info -->
+      <article class="card">
+        <h2>Get in Touch</h2>
+        <p class="location">Oton and Iloilo City, Philippines</p>
+        <p><strong>Email:</strong> gioamatac@gmail.com</p>
+        <p><strong>Facebook:</strong>
+          <a href="https://www.facebook.com/profile.php?id=61591714435041" target="_blank" rel="noopener noreferrer">
+            Visit my Facebook Page
+          </a>
+        </p <p>Suggestions for new places are always welcome.</p>
+      </article>
+
+      <!-- Message form (works on Netlify with no JavaScript) -->
+      <article class="card">
+        <h2>Send a Message</h2>
+        <form name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="button">Send message</button>
+        </form>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gio Patrick B. Amatac. CC 201 My First Website</p>
+  </footer>
+
+</body>
+
+</html>
